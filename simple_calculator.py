@@ -3,7 +3,7 @@ class Calculator:
         return a + b
     def subtract(self, a, b):
         return a - b
-    def multiply(self, a, b):
+    def multiply(self, x, y):
         return a * b
 
 if __name__ == "__main__":
