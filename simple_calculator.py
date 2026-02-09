@@ -4,7 +4,7 @@ class Calculator:
     def subtract(self, a, b):
         return a - b
     def multiply(self, x, y):
-        return a * b
+        return x * y
 
 if __name__ == "__main__":
     calc = Calculator()
